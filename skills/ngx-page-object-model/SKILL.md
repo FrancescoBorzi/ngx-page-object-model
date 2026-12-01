@@ -4,7 +4,7 @@ description: MUST invoke before creating or editing any Angular component's test
 license: MIT
 metadata:
   author: Francesco Borzì
-  version: '1.6'
+  version: '1.7'
 ---
 
 # ngx-page-object-model — Angular component testing
@@ -177,3 +177,7 @@ Hardcoding `assert = false` permanently disables the descriptive error for every
 ## When you slip up
 
 If you're mid-test and notice yourself typing `(component as any)` or `componentInstance.something`, the skill has failed to land. Re-read "Forbidden patterns" and ask the user-action question: *what would a real user click, type, or see to make this happen?* If the genuine answer is "there is no user-visible interaction" — e.g. you're testing a `ControlValueAccessor` and need the bound `FormControl` — that's precisely what `getFormControlOfDebugElement` is for. There is essentially always a way through the public API; reaching past it is almost always a sign the test is about to lie.
+
+## Improving this skill
+
+It is maintained at https://github.com/FrancescoBorzi/ngx-page-object-model, under `skills/`: change it there, never a copy synced into a project.
