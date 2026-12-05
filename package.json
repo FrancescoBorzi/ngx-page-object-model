@@ -21,8 +21,8 @@
     "rxjs": "7.8.2"
   },
   "devDependencies": {
-    "@analogjs/vite-plugin-angular": "2.9.8",
-    "@analogjs/vitest-angular": "2.9.8",
+    "@analogjs/vite-plugin-angular": "3.0.1",
+    "@analogjs/vitest-angular": "3.0.1",
     "@angular-devkit/build-angular": "21.2.31",
     "@angular-devkit/core": "21.2.31",
     "@angular-devkit/schematics": "21.2.31",
